@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>우리 공장 온도 관제판</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4fa;color:#112749;font:15px Arial,'Malgun Gothic',sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:32px 24px}header,section,h2{display:flex;justify-content:space-between;align-items:center;gap:14px}
+h1{margin:6px 0 0;font-size:30px}small{color:#275bb6;font-weight:bold;letter-spacing:2px}header span{color:#47627d}
+section{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr)}
+article,aside{background:white;border:1px solid #dae4f0;border-radius:16px;padding:18px 22px}
+article{color:#516888;font-weight:bold}b{display:block;margin-top:8px;font-size:25px;color:#132f58}
+article:last-child b,.red{color:#cb3441}.blue{color:#175eda}aside{margin-top:16px}
+h2{font-size:18px;margin:0 0 14px}em{font:normal 13px 'Malgun Gothic';color:#566b84}
+.plot{margin:12px 0 32px 44px;height:205px;position:relative;display:flex;background:linear-gradient(#e5ebf4 1px,transparent 1px) 0 0/100% 25%;border-bottom:1px solid #ccd9e9}
+.column{flex:1;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.column div{position:relative;width:52%;max-width:63px;background:#3274e8;border-radius:7px 7px 0 0}
+.red div{background:#e24a52}strong,.column span{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 5px)}
+strong{background:white;padding:1px 4px;z-index:2;border-radius:4px}.column span{bottom:-24px;font-size:13px;color:#435b79}
+.line{position:absolute;width:100%;border-top:2px dashed #b42638;z-index:1;color:#b42638}
+i{position:absolute;left:-43px;font: bold 13px Arial;transform:translateY(-50%)}
+table{width:100%;border-collapse:collapse;text-align:center}th,td{padding:8px;border-bottom:1px solid #edf1f6}th{background:#f3f7fc;color:#495f7d}td:last-child{font-weight:bold}
+@media(max-width:780px){main{padding:15px}section{grid-template-columns:1fr 1fr}article,aside{padding:12px}b{font-size:18px}header,h2{align-items:start;flex-direction:column}.scroll{overflow:auto}.plot{min-width:464px}}
+</style><main><header><div><small>FACTORY &nbsp; / &nbsp; TEMPERATURE</small><h1>우리 공장 온도 관제판</h1></div>
+<span>09:00 – 17:00 &nbsp; · &nbsp; 58℃ 초과 시 경보</span></header>
+<section><article>기록 수<b>8건</b></article><article>평균 온도<b>55.5℃</b></article><article>가장 높은 온도<b>60.0℃ (14:00)</b></article><article>58도 초과<b>3회</b></article></section><aside><h2>시간별 온도 <em>기록 시각 순서　·　파랑 정상　 /　빨강 경보</em></h2>
+<div class="scroll"><div class="plot"><i style="top:0">65℃</i><i style="top:100%">45℃</i>
+<div class="line" style="bottom:65.0%"><i>58℃</i></div><div class="column blue"><div style="height:17.500%"><strong>48.5</strong></div><span>09:00</span></div><div class="column blue"><div style="height:50.000%"><strong>55.0</strong></div><span>10:00</span></div><div class="column blue"><div style="height:56.000%"><strong>56.2</strong></div><span>11:00</span></div><div class="column blue"><div style="height:39.000%"><strong>52.8</strong></div><span>12:00</span></div><div class="column red"><div style="height:65.500%"><strong>58.1</strong></div><span>13:00</span></div><div class="column red"><div style="height:75.000%"><strong>60.0</strong></div><span>14:00</span></div><div class="column red"><div style="height:72.000%"><strong>59.4</strong></div><span>16:00</span></div><div class="column blue"><div style="height:44.000%"><strong>53.8</strong></div><span>17:00</span></div></div></div></aside>
+<aside><h2>전체 기록 <em>기준 대비 = 측정 온도 − 58℃</em></h2>
+<table><thead><tr><th>시간</th><th>온도</th><th>기준 대비</th><th>상태</th></tr></thead>
+<tbody><tr><td>09:00</td><td>48.5 ℃</td><td>-9.5 ℃</td><td class="blue">정상</td></tr><tr><td>10:00</td><td>55.0 ℃</td><td>-3.0 ℃</td><td class="blue">정상</td></tr><tr><td>11:00</td><td>56.2 ℃</td><td>-1.8 ℃</td><td class="blue">정상</td></tr><tr><td>12:00</td><td>52.8 ℃</td><td>-5.2 ℃</td><td class="blue">정상</td></tr><tr><td>13:00</td><td>58.1 ℃</td><td>+0.1 ℃</td><td class="red">경보</td></tr><tr><td>14:00</td><td>60.0 ℃</td><td>+2.0 ℃</td><td class="red">경보</td></tr><tr><td>16:00</td><td>59.4 ℃</td><td>+1.4 ℃</td><td class="red">경보</td></tr><tr><td>17:00</td><td>53.8 ℃</td><td>-4.2 ℃</td><td class="blue">정상</td></tr></tbody></table></aside></main></html>
