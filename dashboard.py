@@ -30,6 +30,10 @@ def main():
     print(TITLE)
     for label, value in stats:
         print(f"{label}: {value}")
+    print("\n시간별 온도")
+    for hour, temp in rows:
+        bar = "■" * max(0, int(temp - 45))
+        print(f"{hour} {temp:.1f}도 {bar}" + (" 경보" if temp > LIMIT else ""))
 
 if __name__ == "__main__":
     main()
